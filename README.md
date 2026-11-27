@@ -11,7 +11,6 @@ This GitHub shows the hands-on side of that work: sales dashboards, data prepara
 | Project | What it does | Tools |
 |---|---|---|
 | [Sales Pipeline Dashboard](https://github.com/BharatJethani2024/sales-pipeline-dashboard-powerbi) | Executive view of pipeline value, won revenue, win rate, region and lead source | Power BI, DAX |
-| [AI Sales Order Automation](https://github.com/BharatJethani2024/sales-order-automation) | Reads handwritten sales receipts with AI and writes each line item to Google Sheets | Make.com, Google Gemini, Google Drive, Google Sheets |
 | [Email-to-Spreadsheet Automation](https://github.com/BharatJethani2024/email-to-sheets) | Pulls daily sales figures out of emails and logs them to a sheet automatically | Make.com, Gmail, Regex, Google Sheets |
 | [Power Query Sales Dashboard](https://github.com/BharatJethani2024/power-query-excel-sales-dashboard) | Sales dashboard built from a large text export with a data model and dynamic calendar | Excel, Power Query, Data Model |
 | [Sales Insights in Tableau](https://github.com/BharatJethani2024/Tableau-Project) | Revenue and profit analysis for a hardware supplier, from SQL data to dashboard | MySQL, Tableau |
