@@ -1,42 +1,36 @@
-Hi 👋, I'm Bharat Jethani
+# Hi, I'm Bharat Jethani 👋
 
-Business and Sales Operations Manager | Program Manager | Project Manager | Workforce Manager | Delivery Manager | CSPO
+**Sales & Business Operations | Revenue Operations | Program Management | AI & Automation**
 
-Ten years of MNC experience across Operations, Delivery, Finance, and HR has given me the knowledge and skills to 
-anticipate business requirements and deliver within tough deadlines. 
-It has also given me an opportunity to work closely and effectively with EMEA and Global management executives as well as colleagues and teams across departments and 
-countries. I am confident in my ability to contribute significantly to support your organization's leadership in driving their 
-strategy and supporting day-to-day operations.
-I can add more value to your organization as I have proven expertise in leading program strategies, organizational, 
-workforce and operational initiatives. A trusted business advisor to management with strong reporting, planning, and analytical skills.
+10+ years at IBM in Dubai across the Middle East & Africa, as Sales Operations Leader MEA and Program Manager & Workforce Manager MEA. I ran forecasting, territory and quota planning, commission payouts and Salesforce CRM reporting for an 80+ member sales team, improved forecast accuracy by 30%, and cut manual reporting effort by 70% by automating dashboards.
 
-Skills
+This GitHub shows the hands-on side of that work: sales dashboards, data preparation, and no-code / AI automations that remove manual data entry.
 
-✅ Microsoft Excel
+## 🚀 Featured projects
 
-✅ SQL
+| Project | What it does | Tools |
+|---|---|---|
+| [Sales Pipeline Dashboard](https://github.com/BharatJethani2024/sales-pipeline-dashboard-powerbi) | Executive view of pipeline value, won revenue, win rate, region and lead source | Power BI, DAX |
+| [AI Sales Order Automation](https://github.com/BharatJethani2024/sales-order-automation) | Reads handwritten sales receipts with AI and writes each line item to Google Sheets | Make.com, Google Gemini, Google Drive, Google Sheets |
+| [Email-to-Spreadsheet Automation](https://github.com/BharatJethani2024/email-to-sheets) | Pulls daily sales figures out of emails and logs them to a sheet automatically | Make.com, Gmail, Regex, Google Sheets |
+| [Power Query Sales Dashboard](https://github.com/BharatJethani2024/power-query-excel-sales-dashboard) | Sales dashboard built from a large text export with a data model and dynamic calendar | Excel, Power Query, Data Model |
+| [Sales Insights in Tableau](https://github.com/BharatJethani2024/Tableau-Project) | Revenue and profit analysis for a hardware supplier, from SQL data to dashboard | MySQL, Tableau |
+| [Coffee Sales Dashboard](https://github.com/BharatJethani2024/Excel-Project-2) | Interactive Excel dashboard with slicers and timelines | Excel, XLOOKUP, Pivot Tables |
 
-✅ POWERBI
+## 🛠 Skills
 
-✅ Looker Studio
+- **Sales & Revenue Operations:** forecasting, pipeline management, territory and quota planning, commission payouts, Salesforce CRM (96 Trailhead badges), HubSpot
+- **Data & BI:** Power BI, Tableau, SQL, Advanced Excel, Power Query, DAX
+- **AI & Automation:** Make.com, Google Gemini, Claude, ChatGPT, Google Sheets automation
+- **Program Management:** transformation programs, workforce planning, process improvement
 
-✅ Tableau 
+## 🎓 Certifications
 
-Projects
+Google AI Professional Certificate (2026) · HubSpot Sales Hub (2025) · Advanced Excel Power Query (2025) · SQL & Power BI, NASBA (2024) · Certified Scrum Product Owner, CSPO (2023)
 
-[👉 PowerBI Data Visualization Project](https://github.com/BharatJethani2024/POWER-BI-Project)
+## 📫 Contact
 
-[👉Tableau Data Visualization Project](https://github.com/BharatJethani2024/Tableau-Project/tree/main)
+- LinkedIn: [linkedin.com/in/bharat-jethani](https://www.linkedin.com/in/bharat-jethani/)
+- Email: Bharatjethani89@gmail.com
 
-
-[👉EXCEL Data Visualization Project](https://github.com/BharatJethani2024/Excel-Project) 
-
-[👉EXCEL Data Visualization Project2](https://github.com/BharatJethani2024/Excel-Project-2)
-
-Contact
-
-📫 Email : Bharatjethani89@gmail.com | 
-
-📞 Contact: Dubai: +971 50 740 3368 | India +91 92578 39554 |
-
-[![linkedin-logo-png-2043](https://github.com/BharatJethani2024/BharatJethani2024/assets/160419979/ba01c3d8-e02f-49fd-8e58-0dcaf13306a8)](https://www.linkedin.com/in/bharat-jethani/)https://www.linkedin.com/in/bharat-jethani/
+Open to Sales Operations, Revenue Operations, Business Operations and Program Management roles in the UAE, India or remote.
