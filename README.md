@@ -10,6 +10,7 @@ This GitHub shows the hands-on side of that work: sales dashboards, data prepara
 
 | Project | What it does | Tools |
 |---|---|---|
+| [Salesforce Sales Ops & Tender Tracker](https://github.com/BharatJethani2024/salesforce-tender-sales-ops) | Two Salesforce dashboards and 14 sample reports for a tender-led business: forecast call, stale deals, win/loss, bids at risk, gap vs L1, delivered not paid, renewals. Includes a sales process deck | Salesforce, Reports & Dashboards, Formulas, Validation Rules |
 | [Sales Ops Command Center](https://github.com/BharatJethani2024/sales-ops-command-center) | Weekly and monthly sales ops reporting: forecast accuracy, pipeline coverage, win/loss, CRM hygiene, tender tracker vs L1, receivables ageing, review pack | Python, SQL, Excel |
 | [Sales Pipeline Dashboard](https://github.com/BharatJethani2024/sales-pipeline-dashboard-powerbi) | Executive view of pipeline value, won revenue, win rate, region and lead source | Power BI, DAX |
 | [Email-to-Spreadsheet Automation](https://github.com/BharatJethani2024/email-to-sheets) | Pulls daily sales figures out of emails and logs them to a sheet automatically | Make.com, Gmail, Regex, Google Sheets |
